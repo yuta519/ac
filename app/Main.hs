@@ -1,10 +1,11 @@
 module Main (main) where
 
-import ABC159
+import ABC167
 import IOUtils
 
 main :: IO ()
 main = do
   s <- getLine
+  t <- getLine
 
-  putStrLn $ solveB s
+  putStrLn $ solveA s t
